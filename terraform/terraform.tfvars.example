@@ -1,0 +1,6 @@
+aws_region          = "us-east-1"
+project_name        = "teilur"
+image_tag           = "latest"
+langfuse_public_key = "pk-lf-xxxxxxxx"
+langfuse_secret_key = "sk-lf-xxxxxxxx"
+langfuse_host       = "https://cloud.langfuse.com"
