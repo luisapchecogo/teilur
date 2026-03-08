@@ -45,6 +45,18 @@ data: {"token": " stock price is..."}
 data: [DONE]
 ```
 
+## Demo
+
+The **[demo notebook](notebooks/demo.ipynb)** shows how to invoke the deployed agent with 5 example queries:
+
+1. Real-time stock price and market cap
+2. Historical stock data with weekly intervals
+3. Financial document retrieval (revenue, net income)
+4. Combined stock + document analysis (valuation)
+5. AWS segment analysis + current price
+
+It uses `boto3` to call `invoke_agent_runtime()` directly. Update the `AGENT_RUNTIME_ARN` in the first cell with your runtime ARN from `terraform output`.
+
 ## Testing
 
 ```bash
